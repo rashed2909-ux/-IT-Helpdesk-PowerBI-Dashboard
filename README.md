@@ -1,7 +1,6 @@
 # -IT-Helpdesk-PowerBI-Dashboard
 📊 IT Helpdesk & SLA Performance Dashboard (Power BI)
-![Dashboard Preview](مشروع%20IT%20Helpdesk.png)
-
+![Dashboard Preview](dashboard.png)
 
 🎯 Project Overview
 
